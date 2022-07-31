@@ -3,11 +3,12 @@
 # A,B를 입력받아 출력하는 소스 코드를 작성하라.
 //백준 사이트는 이 패키지 부분이 있으면 런타임 에러가 난다.
 //마찬가지로 class는 항상 Main으로 해줘야 컴파일 에러가 안난다.
-`package Baekjoon; 
+
+`package Baekjoon;
 
 import java.util.Scanner;
 
-public class AplusB { 
+public class AplusB {
 
 	public static void main(String[] args) {
 		
@@ -24,4 +25,3 @@ public class AplusB {
 
 }
 `
-
